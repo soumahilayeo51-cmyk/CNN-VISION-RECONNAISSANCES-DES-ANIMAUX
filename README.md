@@ -30,7 +30,6 @@ Les images du jeu de données et les poids entraînés ne sont pas inclus (taill
 
 ## Données
 1. le jeu de données des animaux: /kaggle/input/datasets/soumahilayeo/dataset-animal
-2. la clé `WANDB_API_KEY` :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
 
 ## Phase 2
 Apprentissage par transfert (ResNet18 et MobileNetV3-Small pré-entraînés sur ImageNet) et comparaison des 4 modèles : à venir.
