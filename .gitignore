@@ -213,6 +213,10 @@ tempCodeRunnerFile.py
 
 # PyPI configuration file
 .pypirc
+*.pt
+*.pth
+*.zip
+wandb/
 
 # Marimo
 marimo/_static/
