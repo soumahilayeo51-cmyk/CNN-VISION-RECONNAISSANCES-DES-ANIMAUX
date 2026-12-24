@@ -1,0 +1,5 @@
+modele,parametres,entrainables,accuracy,precision_macro,rappel_macro,f1_macro,perte_val,meilleure_epoque,temps_total_min
+CNN ResNet18,11181642,11181642,0.8386,0.8234,0.8250,0.8238,0.4992,15,15.32
+CNN MobileNetV3-Small,1528106,1528106,0.7552,0.7372,0.7263,0.7309,0.7355,14,16.34
+Transfert ResNet18,11181642,5130,0.8573,0.8483,0.8431,0.8450,0.4382,4,15.80
+Transfert MobileNetV3-Small,1528106,601098,0.8382,0.8305,0.8166,0.8229,0.4939,15,15.19
