@@ -1,0 +1,1 @@
+Placez ici les notebooks (phase1_cnn_animaux.ipynb et phase2_transfert_animaux.ipynb téléchargés depuis Kaggle).
