@@ -1,0 +1,11 @@
+classe,CNN ResNet18,CNN MobileNetV3-Small,Transfert ResNet18,Transfert MobileNetV3-Small
+dog,0.825,0.742,0.855,0.817
+horse,0.820,0.705,0.804,0.813
+elephant,0.823,0.708,0.875,0.826
+butterfly,0.866,0.827,0.887,0.869
+chicken,0.902,0.844,0.900,0.882
+cat,0.763,0.627,0.824,0.731
+cow,0.747,0.600,0.760,0.756
+sheep,0.763,0.666,0.802,0.789
+spider,0.913,0.871,0.932,0.926
+squirrel,0.817,0.719,0.811,0.819
